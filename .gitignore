@@ -1,0 +1,8 @@
+# rename-the-planet — local build leftovers, never committed
+__pycache__/
+*.py[cod]
+*.tar.gz
+.bundle/
+output/
+.DS_Store
+*.log
